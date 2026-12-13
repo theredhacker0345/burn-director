@@ -129,7 +129,6 @@ lib/
 scripts/
   mock-obs.mjs          # obs-websocket 5 protocol mock (auth, batch, events)
   test-pipeline.mjs     # latency e2e test (exit 1 on any failure)
-skills/                 # AI-assistant guardrails: OpenUI + design SKILL.md files
 ```
 
 ## Contributing
